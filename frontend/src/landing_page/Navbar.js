@@ -54,7 +54,8 @@ function Navbar() {
                 <Link className="nav-link active" to="/support">
                   Support
                 </Link>
-            <li>
+            </li>
+            <li className="nav-item " >
             <a className="nav-link active" href="https://zerodha-clone-dashboard-3v0t.onrender.com">
               Go to Dashboard
               </a>
